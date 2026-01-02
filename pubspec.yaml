@@ -1,0 +1,31 @@
+name: my_fish
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.0.4
+  flutter_tts: ^3.8.3
+  google_fonts: ^6.1.0
+  http: ^1.1.0 # Added HTTP dependency
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Asset paths must be perfectly indented and contain no trailing spaces
+  assets:
+    - assets/images/
+    - assets/model/
+    - assets/locale/
